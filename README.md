@@ -1,27 +1,123 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>Building real-world AI-driven applications like Bharat Lens (legal assistant) and QueueSmart (smart queue management system) focused on solving practical problems<br><br>👯 I’m looking to collaborate on<br>Projects involving AI/ML, system design, and scalable web applications<br><br>🤝 I’m looking for help with<br>Production deployment, backend architecture, and scaling applications<br><br>🌱 I’m currently learning<br>Mathematics for Machine Learning, core ML algorithms, and applied AI development<br><br>💬 Ask me about<br>Python, AI projects, hackathons, and building end-to-end applications<br><br>⚡ Fun fact<br>I focus on building functional systems and competing in hackathons, not just learning theory
+[![PSeries — Prerit R Deyagond, Full-Stack Developer • AI / ML, Bengaluru, India](./pseries-3d.png)](https://preritrd.vercel.app/)
 
+<p align="center">
+  <strong><a href="https://preritrd.vercel.app/">Explore PSeries ↗</a></strong> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/prerit-r-deyagond-935218332/">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="mailto:preritrd5@gmail.com">Email me</a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_itz_me_preritrd7) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Prerit R Deyagond) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Prerit R Deyagond) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:preritrd5@gmail.com) 
+I’m **Prerit R Deyagond**. I build full-stack applications and explore where AI agents can help people investigate problems, from failed software builds to patterns in customer complaints.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Apache Groovy](https://img.shields.io/badge/Apache%20Groovy-4298B8.svg?style=for-the-badge&logo=Apache+Groovy&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![ROS](https://img.shields.io/badge/ros-%230A0FF9.svg?style=for-the-badge&logo=ros&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black) ![Web3.js](https://img.shields.io/badge/web3.js-F16822?style=for-the-badge&logo=web3.js&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Affinity Designer](https://img.shields.io/badge/affinity%20desginer-%231B72BE.svg?style=for-the-badge&logo=affinity-designer&logoColor=white) ![Invision](https://img.shields.io/badge/invision-FF3366?style=for-the-badge&logo=invision&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jasmine](https://img.shields.io/badge/-Jasmine-%238A4182?style=for-the-badge&logo=Jasmine&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Preritrd5&theme=slateorange&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Preritrd5&theme=slateorange&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Preritrd5&theme=slateorange&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Open to internships** in AI/ML and software engineering.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Preritrd5&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## Selected work
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Preritrd5&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### UrPlaced
+<sub>PLACEMENT MANAGEMENT · IN DEVELOPMENT</sub>
 
----
-[![](https://komarev.com/ghpvc/?username=Preritrd5&icon=0&color=0)](https://visitcount.itsvg.in)
+One place for students to prepare for interviews and placement teams to manage recruitment drives across colleges.
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<code>Next.js</code> <code>PostgreSQL</code> <code>Gemini</code>
+
+[Explore ↗](https://urplaced.vercel.app/) · [Source](https://github.com/Preritrd5/UrPlaced)
+
+</td>
+<td width="50%" valign="top">
+
+### HealOps
+<sub>DEVELOPER TOOLS · CI/CD</sub>
+
+Investigates failed pipelines and proposes a patch that developers can review and validate on a separate branch.
+
+<code>React</code> <code>Supabase</code> <code>GitHub API</code>
+
+[Explore ↗](https://healopsai.vercel.app/) · [Source](https://github.com/Preritrd5/HealOps)
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### OmniJudge
+<sub>AI-ASSISTED EVALUATION</sub>
+
+Helps hackathon judges compare submissions against a shared rubric and review the evidence behind each score.
+
+<code>TanStack Start</code> <code>TypeScript</code> <code>Gemini</code>
+
+[Explore ↗](https://innovjudge.vercel.app/) · [Source](https://github.com/Preritrd5/OmniJudge)
+
+</td>
+<td valign="top">
+
+### BhuSetu3D
+<sub>GEOSPATIAL · TEAM PROJECT</sub>
+
+Our team is exploring how to connect land parcels, buildings and individual units in a 3D property map.
+
+<code>CesiumJS</code> <code>PostGIS</code> <code>FastAPI</code>
+
+[Explore ↗](https://bhusetu3d.vercel.app/) · [Source](https://github.com/Preritrd5/BhuSetu3D)
+
+</td>
+</tr>
+</table>
+
+**More projects**
+
+- [SNPSUNEXUS ↗](https://snpsunexus.vercel.app/) — Academic resources and campus updates in one portal.
+- [ExamDuty ↗](https://examdutys.vercel.app/) — Exam seating and faculty duty allocation. [Source](https://github.com/Preritrd5/examduty)
+- [Sapthahacks ↗](https://sapthahacks.vercel.app/) — Event website for the Sapthahacks hackathon. [Source](https://github.com/Preritrd5/Sapthahacks)
+
+## What I work with
+
+| Area | Tools and techniques |
+| --- | --- |
+| Languages | Python · TypeScript · JavaScript · Java · C |
+| Web | React · Next.js · Tailwind CSS · Node.js · Express · FastAPI |
+| AI and data | Gemini · Retrieval-augmented generation · Multi-agent workflows · Apache Spark |
+| Storage | PostgreSQL · PostGIS · Supabase · MongoDB · MySQL · Firebase |
+| Development | Git · GitHub · Docker · Postman · Vercel |
+
+## Beyond the projects
+
+**250+ problems solved** across LeetCode and GeeksforGeeks. I practice [data structures and algorithms in Java](https://github.com/Preritrd5/Data-Structures-and-Algorithms) and study the mathematics behind machine learning.
+
+<details>
+<summary><strong>5 hackathons</strong> · 2026 participation</summary>
+
+- EPOCH’26 Grand National Hackathon
+- RIFT Hackathon
+- Build for Bengaluru Hackathon
+- Hack2Skill Hackathon
+- Smart India Hackathon
+
+</details>
+
+<details>
+<summary><strong>10 certifications</strong> · Anthropic, Infosys Springboard and Cisco</summary>
+
+**Anthropic**
+
+- Claude with Google Vertex AI
+- Claude Code in Action
+- Introduction to Agent Skills
+- Claude 101
+- AI Fluency for Students
+- AI Fluency for Educators
+- AI Fluency for Nonprofits
+
+**Infosys Springboard**
+
+- Data Science
+- Cyber Security Foundation
+
+**Cisco Networking Academy**
+
+- Introduction to Cybersecurity
+
+</details>
